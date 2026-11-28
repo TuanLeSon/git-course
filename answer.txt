@@ -1,0 +1,2 @@
+git config --local user.name "Udemy-LeSonTuan"
+git config --local user.email "lesontuanvp@gmail.com"
